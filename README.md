@@ -2,6 +2,26 @@
 
 Система обліку сировини на виробництві: надходження, витрати, залишки на складах і контроль використання матеріалів у виробничих процесах.
 
+## Скріншоти
+
+![Вхід до системи](docs/screenshots/login.png)
+
+![Залишки сировини](docs/screenshots/stock.png)
+
+![Надходження сировини](docs/screenshots/receipts.png)
+
+![Списання у виробництво](docs/screenshots/issues.png)
+
+![Виробничі партії](docs/screenshots/batches.png)
+
+![Заявки на закупівлю](docs/screenshots/purchase-requests.png)
+
+![Звіти](docs/screenshots/reports.png)
+
+![Довідники](docs/screenshots/references.png)
+
+![Користувачі та ролі](docs/screenshots/users.png)
+
 ## Мета
 
 Забезпечити прозорий облік сировини від моменту закупівлі до списання у виробництво, зменшити втрати та спростити звітність для складу й керівництва.
